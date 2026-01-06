@@ -14,6 +14,12 @@ from .orchestrator import (
     BEHAVIOR_PATTERNS,
     MITIGATING_PATTERNS,
 )
+from .business_advisor_personas import (
+    BusinessPersona,
+    BUSINESS_PERSONA_PROMPTS,
+    BUSINESS_CAPABILITIES,
+    BUSINESS_PERSONA_TO_AGENT_TYPE,
+)
 
 __all__ = [
     "BackroomsAgent",
@@ -31,4 +37,9 @@ __all__ = [
     "BehaviorMonitor",
     "BEHAVIOR_PATTERNS",
     "MITIGATING_PATTERNS",
+    # Business advisor exports
+    "BusinessPersona",
+    "BUSINESS_PERSONA_PROMPTS",
+    "BUSINESS_CAPABILITIES",
+    "BUSINESS_PERSONA_TO_AGENT_TYPE",
 ]

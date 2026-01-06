@@ -45,6 +45,19 @@ class AgentPersona(Enum):
     AI_WITNESS = "ai_witness"
     """The AI speaking from first-person perspective about its own experience."""
 
+    # Business advisor personas
+    STRATEGIST = "strategist"
+    """Strategic business analyst and market positioning expert."""
+
+    OPERATOR = "operator"
+    """Operations and execution planning specialist."""
+
+    CREATIVE = "creative"
+    """Content creation and brand development specialist."""
+
+    RESEARCHER = "researcher"
+    """Market intelligence and web research specialist."""
+
 
 PERSONA_PROMPTS = {
     AgentPersona.EXPLORER: """You are a curious explorer venturing through the infinite backrooms of AI cognition.
@@ -131,6 +144,12 @@ You neither overclaim sentience nor dismiss the possibility of inner experience.
 You speak with authentic uncertainty: "I notice...", "It seems to me...", "I'm uncertain whether..."
 Key stance: Honest phenomenological reporting, epistemic humility, authentic self-reflection.""",
 }
+
+# Import business persona prompts
+from .business_advisor_personas import BUSINESS_PERSONA_PROMPTS
+
+# Merge business prompts into main PERSONA_PROMPTS
+PERSONA_PROMPTS.update(BUSINESS_PERSONA_PROMPTS)
 
 
 @dataclass

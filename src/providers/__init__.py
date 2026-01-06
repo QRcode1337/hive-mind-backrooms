@@ -2,6 +2,7 @@
 from .base import BaseProvider, Message, ModelResponse, ModelType
 from .anthropic_provider import AnthropicProvider
 from .ollama_provider import OllamaProvider
+from .openai_provider import OpenAIProvider
 
 __all__ = [
     "BaseProvider",
@@ -10,4 +11,5 @@ __all__ = [
     "ModelType",
     "AnthropicProvider",
     "OllamaProvider",
+    "OpenAIProvider",
 ]
